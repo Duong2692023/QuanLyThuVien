@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11.125, 8.5" name="DataClasses1">
+  <DataContextMoniker Name="/DataClasses1DataContext" />
+  <nestedChildShapes>
+    <classShape Id="b6587dde-ab3e-4bde-8464-d7c11b5c3342" absoluteBounds="4, 1.75, 2, 1.3862939453125">
+      <DataClassMoniker Name="/DataClasses1DataContext/LoginLog" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c0e08fe3-44b5-43e6-9145-4c436698206c" absoluteBounds="4.015, 2.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="87b46a49-1751-4f00-a915-879b3435dad8" absoluteBounds="7.5, 1.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/DataClasses1DataContext/User" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c9a05d33-9694-4a85-a27a-6ec8c7c2b5ba" absoluteBounds="7.5150000000000006, 2.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(7.5 : 2.6675439453125); (6 : 2.6675439453125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataClasses1DataContext/User/User_LoginLog" />
+      <nodes>
+        <classShapeMoniker Id="87b46a49-1751-4f00-a915-879b3435dad8" />
+        <classShapeMoniker Id="b6587dde-ab3e-4bde-8464-d7c11b5c3342" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="477bbe90-5953-49a3-a469-014e399b8337" absoluteBounds="5.625, 3.625, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/DataClasses1DataContext/Reader" />
+      <nestedChildShapes>
+        <elementListCompartment Id="30e30a4a-80d4-400e-91cc-72118635947a" absoluteBounds="5.64, 4.085, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="416ead96-ae91-4d6d-ab97-2ad4311c0fab" absoluteBounds="8.875, 3.5, 2, 2.5401025390625">
+      <DataClassMoniker Name="/DataClasses1DataContext/Book" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c3bc1f81-b954-4460-9cb2-d7f74a9030e6" absoluteBounds="8.89, 3.96, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7e3588dc-cca4-4998-9dda-5dd8bfe72f8e" absoluteBounds="3.125, 3.625, 2, 1.3862939453125">
+      <DataClassMoniker Name="/DataClasses1DataContext/BorrowTicket" />
+      <nestedChildShapes>
+        <elementListCompartment Id="dd076a87-84ca-41ea-bcd9-de5d7ab4ad1a" absoluteBounds="3.1399999999999997, 4.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

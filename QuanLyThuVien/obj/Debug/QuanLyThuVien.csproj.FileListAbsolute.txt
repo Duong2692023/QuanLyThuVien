@@ -1,0 +1,17 @@
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\bin\Debug\QuanLyThuVien.exe.config
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\bin\Debug\QuanLyThuVien.exe
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\bin\Debug\QuanLyThuVien.pdb
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.csproj.AssemblyReference.cache
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.frm_login.resources
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.Properties.Resources.resources
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.csproj.GenerateResource.cache
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.csproj.CoreCompileInputs.cache
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.exe
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.pdb
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.exe.config
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.frm_Reader.resources
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyTh.B5137F7B.Up2Date
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.frm_listbook.resources
+C:\Users\Nguyen Tran Duong\OneDrive - HUCE\Documents\C#\Bài tập ôn tập\NguyenTranDuong-0006568-68PM4\QuanLyThuVien\QuanLyThuVien\obj\Debug\QuanLyThuVien.form_Muon.resources
